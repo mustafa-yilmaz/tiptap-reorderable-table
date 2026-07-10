@@ -1,70 +1,35 @@
-# Getting Started with Create React App
+# Notion-style editor with reorderable tables
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This app is a browser-based Notion-style workspace prototype. It includes a page sidebar, editable rich-text pages, a formatting toolbar, and an inline database table whose rows and columns can be edited and reordered with drag-and-drop.
 
-## Available Scripts
+## Browser-only testing
 
-In the project directory, you can run:
+Yes — once the app is already running on a local dev server or deployed to a hosted URL, you can test the user-facing solution entirely in a web browser. You do **not** need terminal commands for the manual QA flow itself.
+
+Use the in-app **Browser QA** checklist at the bottom of the page, or follow these steps:
+
+1. Open the deployed app URL, or open `http://localhost:3000` if someone has already started the local dev server for you.
+2. Confirm the **Notion Clone** header and **Acme Workspace** sidebar are visible.
+3. Click **Product Roadmap** and **Meeting Notes** in the sidebar to verify page switching.
+4. Click **+ New page** and confirm a new untitled page appears and opens.
+5. Type in the editor and use **Bold**, **Italic**, **Bullets**, **Numbers**, and **Divider**.
+6. Edit cells directly in the **Launch tracker** table.
+7. Drag row handles (`⋮⋮`) to reorder rows.
+8. Drag column header handles (`⋮⋮`) to reorder columns.
+9. Click **+ Row** and **+ Column** to confirm the inline table expands.
+
+If you only have the source repository on your machine and no hosted URL, a browser alone cannot compile and serve the React app. In that case, someone or some deployment service must start or host the app first; after that, browser-only testing is enough.
+
+## Available scripts
 
 ### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Runs the app in development mode at [http://localhost:3000](http://localhost:3000).
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### `npm test -- --watchAll=false`
 
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Runs the automated test suite once.
 
 ### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Builds the app for production to the `build` folder.
