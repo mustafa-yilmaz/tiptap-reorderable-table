@@ -1,8 +1,9 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders the Notion clone workspace', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByText('Notion Clone')).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: /Launch tracker/i })).toBeInTheDocument();
+  expect(screen.getByText(/Test this without terminal commands/i)).toBeInTheDocument();
 });
